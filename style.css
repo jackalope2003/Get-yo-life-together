@@ -1,99 +1,157 @@
+:root {
+    --bg-base: #000000;
+    --bg-surface: #111111;
+    --bg-elevated: #181818;
+    --accent-gold: #fff360;
+    --accent-task: #f0e33f;
+    --accent-bronze: #d2944c;
+    --text-primary: #e6f4ee;
+    --text-muted: #b8c9c2;
+}
+
+body {
+    color: var(--text-primary);
+    background-color: var(--bg-base);
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 16px;
+}
+
 h1 {
     font-family: "Tiro Gurmukhi", serif;
     text-align: center;
-    color: #fff360;
+    color: var(--accent-gold);
+    font-size: clamp(2rem, 5vw, 3.25rem);
 }
 
 h2 {
     text-align: center;
     text-transform: uppercase;
-    color: #fff360;
+    color: var(--accent-gold);
 }
 
-.tracker-form h3 {
-    color: #b47a3d;
-    text-align: center;
-    margin-top: 0;
-    margin-bottom: 16px;
-}
-
-body {
-    color: #bbdfd1;
-    background-color: #000000;
-    max-width: 1400px;
-    margin: 0 auto;
-    padding: 20px;
-}
-
-img {
+.hero-img {
     display: block;
-    margin-left: auto;
-    margin-right: auto;
+    margin: 0 auto;
     max-width: 100%;
-    height: auto;
+    max-height: 240px;
+    width: auto;
+    object-fit: cover;
 }
 
 .day-card {
-    background-color: #111111;
-    border: 1px solid #b47a3d;
+    background-color: var(--bg-surface);
+    border: 1px solid var(--accent-bronze);
     border-radius: 8px;
     padding: 16px 12px;
     text-align: center;
-    color: #bbdfd1;
+    color: var(--text-primary);
 }
 
 .day-card h2 {
     font-size: 1.15rem;
     margin-top: 0;
     margin-bottom: 12px;
-    border-bottom: 1px solid #b47a3d;
+    border-bottom: 1px solid var(--accent-bronze);
     padding-bottom: 6px;
 }
 
 .day-card .list-group-item {
     background-color: transparent;
-    border-color: rgba(180, 122, 61, 0.35);
-    color: #f0e33f;
-    font-size: 0.9rem;
+    border-color: rgba(210, 148, 76, 0.35);
+    color: var(--accent-task);
+    font-size: 0.95rem;
     text-align: center;
+    padding: 10px 8px;
+}
+
+.tracker-form {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--accent-bronze);
+    border-radius: 8px;
+    padding: 20px;
+    max-width: 680px;
+    margin: 0 auto;
+}
+
+.tracker-form h3 {
+    color: var(--accent-bronze);
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 16px;
+    font-size: 1.2rem;
+}
+
+.tracker-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 8px;
+}
+
+.tracker-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px;
+    border-radius: 6px;
+    background-color: var(--bg-elevated);
+    cursor: pointer;
+    min-height: 44px;
+}
+
+.tracker-option input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--accent-bronze);
 }
 
 .accordion-item {
-    background-color: #111111;
-    border: 1px solid #b47a3d;
-    color: #bbdfd1;
+    background-color: var(--bg-surface);
+    border: 1px solid var(--accent-bronze);
+    color: var(--text-primary);
 }
 
 .accordion-button {
-    background-color: #181818;
-    color: #fff360;
+    background-color: var(--bg-elevated);
+    color: var(--accent-gold);
     font-weight: 600;
 }
 
 .accordion-button:not(.collapsed) {
-    background-color: #241c10;
-    color: #fff360;
+    background-color: #261c10;
+    color: var(--accent-gold);
     box-shadow: none;
 }
 
 .accordion-button:focus {
-    box-shadow: 0 0 0 0.2rem rgba(180, 122, 61, 0.35);
+    box-shadow: 0 0 0 0.2rem rgba(210, 148, 76, 0.4);
 }
 
-.tracker-form {
-    background-color: #111111;
-    border: 1px solid #b47a3d;
-    border-radius: 8px;
-    padding: 20px;
-    max-width: 400px;
-    margin: 40px auto;
-    text-align: center;
+.footer-note {
+    color: var(--text-muted);
+    font-size: 0.9rem;
 }
 
-.tracker-form label {
-    display: block;
-    margin-bottom: 10px;
-    cursor: pointer;
-    text-align: left;
-    padding-left: 30%;
+/* Tablet and up */
+@media (min-width: 576px) {
+    .tracker-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 768px) {
+    body {
+        padding: 24px;
+    }
+
+    .hero-img {
+        max-height: 360px;
+    }
+}
+
+/* Large screens */
+@media (min-width: 1200px) {
+    .tracker-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
 }
