@@ -37,109 +37,150 @@
 	</head>
 
 	<body>
+		<!-- 1. Bootstrap Navbar -->
+		<nav class="navbar navbar-expand-md navbar-dark bg-dark border-bottom border-warning-subtle rounded mb-4 px-3">
+			<a class="navbar-brand text-warning fw-bold" href="#">Get Yo Life Together</a>
+			<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+				<span class="navbar-toggler-icon"></span>
+			</button>
+			<div class="collapse navbar-collapse" id="mainNav">
+				<ul class="navbar-nav ms-auto gap-2">
+					<li class="nav-item">
+						<a class="nav-link" href="#schedule">Schedule</a>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link" href="#tracker">Weekly Tracker</a>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link" href="#routine-tips">Tips &amp; Motivation</a>
+					</li>
+				</ul>
+			</div>
+		</nav>
+
 		<header class="mb-4">
 			<h1>Get yo life together</h1>
 			<img src="Spongebob.jpeg" alt="Spongebob putting his finger in Squidwards face and screaming at him to get a job" class="hero-img img-fluid">
 		</header>
 
-		<main class="container my-5">
+		<main id="schedule" class="container my-5">
 			<h2 class="text-warning mb-3 text-center">Your Weekly Schedule</h2>
-			<div class="schedule-scroll-container d-flex flex-row overflow-x-auto gap-3 pb-3">
+
+			<!-- 2. Bootstrap Alert -->
+			<div id="statusAlert" class="alert alert-warning alert-dismissible fade show text-center mb-4" role="alert">
+				<strong>Game plan:</strong> Knock out your daily blocks, check off completed days below, and hit Submit for streamers.
+				<button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+			</div>
+
+			<!-- Bootstrap Grid: Rows and Columns -->
+			<div class="row row-cols-1 row-cols-md-2 row-cols-xl-4 g-4">
 				<!-- Sunday -->
-				<section class="card day-card flex-shrink-0">
-					<div class="card-body">
-						<h2>Sunday</h2>
-						<ul class="list-unstyled">
-							<li>Make a healthy breakfast</li>
-							<li>Watch some sports while you eat</li>
-							<li>Do some homework</li>
-							<li>Go to intramural game</li>
-						</ul>
-					</div>
-				</section>
+				<div class="col">
+					<section class="card day-card h-100">
+						<div class="card-body">
+							<h2>Sunday</h2>
+							<!-- 3. Bootstrap List Group -->
+							<ul class="list-group list-group-flush">
+								<li class="list-group-item">Make a healthy breakfast</li>
+								<li class="list-group-item">Watch some sports while you eat</li>
+								<li class="list-group-item">Do some homework</li>
+								<li class="list-group-item">Go to intramural game</li>
+							</ul>
+						</div>
+					</section>
+				</div>
 
 				<!-- Monday -->
-				<section class="card day-card flex-shrink-0">
-					<div class="card-body">
-						<h2>Monday</h2>
-						<ul class="list-unstyled">
-							<li>Make a healthy breakfast</li>
-							<li>Go to class</li>
-							<li>Go to club meeting</li>
-							<li>Go to intramural game</li>
-						</ul>
-					</div>
-				</section>
+				<div class="col">
+					<section class="card day-card h-100">
+						<div class="card-body">
+							<h2>Monday</h2>
+							<ul class="list-group list-group-flush">
+								<li class="list-group-item">Make a healthy breakfast</li>
+								<li class="list-group-item">Go to class</li>
+								<li class="list-group-item">Go to club meeting</li>
+								<li class="list-group-item">Go to intramural game</li>
+							</ul>
+						</div>
+					</section>
+				</div>
 
 				<!-- Tuesday -->
-				<section class="card day-card flex-shrink-0">
-					<div class="card-body">
-						<h2>Tuesday</h2>
-						<ul class="list-unstyled">
-							<li>Go to class</li>
-							<li>Make a healthy lunch</li>
-							<li>Do some homework</li>
-						</ul>
-					</div>
-				</section>
+				<div class="col">
+					<section class="card day-card h-100">
+						<div class="card-body">
+							<h2>Tuesday</h2>
+							<ul class="list-group list-group-flush">
+								<li class="list-group-item">Go to class</li>
+								<li class="list-group-item">Make a healthy lunch</li>
+								<li class="list-group-item">Do some homework</li>
+							</ul>
+						</div>
+					</section>
+				</div>
 
 				<!-- Wednesday -->
-				<section class="card day-card flex-shrink-0">
-					<div class="card-body">
-						<h2>Wednesday</h2>
-						<ul class="list-unstyled">
-							<li>Make a healthy breakfast</li>
-							<li>Go to class</li>
-							<li>Go to the gym</li>
-							<li>Make a healthy lunch</li>
-						</ul>
-					</div>
-				</section>
+				<div class="col">
+					<section class="card day-card h-100">
+						<div class="card-body">
+							<h2>Wednesday</h2>
+							<ul class="list-group list-group-flush">
+								<li class="list-group-item">Make a healthy breakfast</li>
+								<li class="list-group-item">Go to class</li>
+								<li class="list-group-item">Go to the gym</li>
+								<li class="list-group-item">Make a healthy lunch</li>
+							</ul>
+						</div>
+					</section>
+				</div>
 
 				<!-- Thursday -->
-				<section class="card day-card flex-shrink-0">
-					<div class="card-body">
-						<h2>Thursday</h2>
-						<ul class="list-unstyled">
-							<li>Go to class</li>
-							<li>Make a healthy lunch</li>
-							<li>Go to class</li>
-							<li>Go to work</li>
-						</ul>
-					</div>
-				</section>
+				<div class="col">
+					<section class="card day-card h-100">
+						<div class="card-body">
+							<h2>Thursday</h2>
+							<ul class="list-group list-group-flush">
+								<li class="list-group-item">Go to class</li>
+								<li class="list-group-item">Make a healthy lunch</li>
+								<li class="list-group-item">Go to class</li>
+								<li class="list-group-item">Go to work</li>
+							</ul>
+						</div>
+					</section>
+				</div>
 
 				<!-- Friday -->
-				<section class="card day-card flex-shrink-0">
-					<div class="card-body">
-						<h2>Friday</h2>
-						<ul class="list-unstyled">
-							<li>Make a healthy breakfast</li>
-							<li>Do some homework</li>
-							<li>Go to the gym</li>
-							<li>Make a healthy lunch</li>
-						</ul>
-					</div>
-				</section>
+				<div class="col">
+					<section class="card day-card h-100">
+						<div class="card-body">
+							<h2>Friday</h2>
+							<ul class="list-group list-group-flush">
+								<li class="list-group-item">Make a healthy breakfast</li>
+								<li class="list-group-item">Do some homework</li>
+								<li class="list-group-item">Go to the gym</li>
+								<li class="list-group-item">Make a healthy lunch</li>
+							</ul>
+						</div>
+					</section>
+				</div>
 
 				<!-- Saturday -->
-				<section class="card day-card flex-shrink-0">
-					<div class="card-body">
-						<h2>Saturday</h2>
-						<ul class="list-unstyled">
-							<li>Make a healthy breakfast</li>
-							<li>Go to work</li>
-						</ul>
-					</div>
-				</section>
+				<div class="col">
+					<section class="card day-card h-100">
+						<div class="card-body">
+							<h2>Saturday</h2>
+							<ul class="list-group list-group-flush">
+								<li class="list-group-item">Make a healthy breakfast</li>
+								<li class="list-group-item">Go to work</li>
+							</ul>
+						</div>
+					</section>
+				</div>
 			</div>
 		</main>
 
-		<footer class="extra-motivation text-center my-4">
-			<h2>Get some <a href="https://youtu.be/Bzpx9YZxK4o?si=dOlRZIz8JLUK5WWD" target="_blank">extra motivation</a> if you're not feeling up to it today.</h2>
-		</footer>
-
-		<form class="tracker-form">
+		<!-- Completion Tracker Form -->
+		<form id="tracker" class="tracker-form">
 			<h3>What days did you complete your tasks this week?</h3>
 			<label><input type="checkbox" name="sunday"> Sunday</label>
 			<label><input type="checkbox" name="monday"> Monday</label>
@@ -148,8 +189,44 @@
 			<label><input type="checkbox" name="thursday"> Thursday</label>
 			<label><input type="checkbox" name="friday"> Friday</label>
 			<label><input type="checkbox" name="saturday"> Saturday</label>
-			<button id="celebrateBtn" type="button">Submit</button>
+			<!-- 4. Bootstrap Button -->
+			<button id="celebrateBtn" type="button" class="btn btn-warning fw-bold mt-3">Submit</button>
 		</form>
+
+		<!-- 5. Bootstrap Accordion -->
+		<section id="routine-tips" class="container my-5" style="max-width: 720px;">
+			<h2 class="text-warning mb-3 text-center">Tips &amp; Extra Motivation</h2>
+			<div class="accordion" id="motivationAccordion">
+				<div class="accordion-item">
+					<h3 class="accordion-header">
+						<button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+							Sticking to Work &amp; Class Days
+						</button>
+					</h3>
+					<div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#motivationAccordion">
+						<div class="accordion-body">
+							Prep meals ahead on lighter days so Thursday and Saturday mornings stay low-friction.
+						</div>
+					</div>
+				</div>
+				<div class="accordion-item">
+					<h3 class="accordion-header">
+						<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+							Need Extra Motivation Today?
+						</button>
+					</h3>
+					<div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#motivationAccordion">
+						<div class="accordion-body text-center">
+							Get some <a href="https://youtu.be/Bzpx9YZxK4o?si=dOlRZIz8JLUK5WWD" target="_blank" rel="noopener noreferrer" class="link-warning fw-bold">extra motivation</a> if you're not feeling up to it today.
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<footer class="extra-motivation text-center my-4">
+			<p class="small text-secondary mb-0">Weekly Routine Planner</p>
+		</footer>
 
 		<!-- Canvas for Streamers -->
 		<canvas id="streamerCanvas" aria-hidden="true"></canvas>
@@ -162,6 +239,7 @@
 			const canvas = document.getElementById("streamerCanvas");
 			const ctx = canvas.getContext("2d");
 			const button = document.getElementById("celebrateBtn");
+			const trackerForm = document.getElementById("tracker");
 
 			const colors = [
 				"#ea9999", // Patrick dark pink
@@ -267,6 +345,15 @@
 			}
 
 			function celebrate() {
+				const checkedCount = trackerForm.querySelectorAll('input[type="checkbox"]:checked').length;
+				const alertBox = document.getElementById("statusAlert");
+
+				if (alertBox) {
+					alertBox.classList.remove("d-none", "alert-warning");
+					alertBox.classList.add("alert-success", "show");
+					alertBox.innerHTML = `<strong>Logged:</strong> You completed tasks on <strong>${checkedCount}</strong> of 7 days this week.<button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>`;
+				}
+
 				if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
 					return;
 				}
