@@ -10,7 +10,7 @@ h2 {
     color: #fff360;
 }
 
-h3 {
+.tracker-form h3 {
     color: #b47a3d;
     text-align: center;
     margin-top: 0;
@@ -19,7 +19,7 @@ h3 {
 
 body {
     color: #bbdfd1;
-    background-color: black;
+    background-color: #000000;
     max-width: 1400px;
     margin: 0 auto;
     padding: 20px;
@@ -33,36 +33,13 @@ img {
     height: auto;
 }
 
-.schedule-scroll-container {
-    scroll-snap-type: x mandatory;
-    -webkit-overflow-scrolling: touch;
-}
-
-.schedule-scroll-container .day-card {
-    width: 280px;
-    scroll-snap-align: start;
-}
-
-.schedule-scroll-container::-webkit-scrollbar {
-    height: 8px;
-}
-
-.schedule-scroll-container::-webkit-scrollbar-track {
-    background: #111111;
-    border-radius: 4px;
-}
-
-.schedule-scroll-container::-webkit-scrollbar-thumb {
-    background-color: #b47a3d;
-    border-radius: 4px;
-}
-
 .day-card {
     background-color: #111111;
     border: 1px solid #b47a3d;
     border-radius: 8px;
     padding: 16px 12px;
     text-align: center;
+    color: #bbdfd1;
 }
 
 .day-card h2 {
@@ -73,20 +50,37 @@ img {
     padding-bottom: 6px;
 }
 
-.day-card ul {
-    margin: 0;
-    padding-left: 0;
-    list-style-type: none;
+.day-card .list-group-item {
+    background-color: transparent;
+    border-color: rgba(180, 122, 61, 0.35);
+    color: #f0e33f;
     font-size: 0.9rem;
     text-align: center;
-    color: #f0e33f;
 }
 
-.day-card li {
-    margin-bottom: 8px;
+.accordion-item {
+    background-color: #111111;
+    border: 1px solid #b47a3d;
+    color: #bbdfd1;
 }
 
-form {
+.accordion-button {
+    background-color: #181818;
+    color: #fff360;
+    font-weight: 600;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: #241c10;
+    color: #fff360;
+    box-shadow: none;
+}
+
+.accordion-button:focus {
+    box-shadow: 0 0 0 0.2rem rgba(180, 122, 61, 0.35);
+}
+
+.tracker-form {
     background-color: #111111;
     border: 1px solid #b47a3d;
     border-radius: 8px;
@@ -96,21 +90,10 @@ form {
     text-align: center;
 }
 
-form label {
+.tracker-form label {
     display: block;
     margin-bottom: 10px;
     cursor: pointer;
     text-align: left;
     padding-left: 30%;
-}
-
-button {
-    background-color: #b47a3d;
-    color: black;
-    border: none;
-    padding: 10px 20px;
-    font-weight: bold;
-    border-radius: 4px;
-    cursor: pointer;
-    margin-top: 15px;
 }
